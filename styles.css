@@ -1,1 +1,140 @@
-/*  your css code here. If applicable */
+body {
+    background-color: #f6f6f6;
+    font-family: Arial, sans-serif;
+}
+
+.shopping-cart {
+    padding-bottom: 50px;
+}
+
+/* Block Heading */
+
+.block-heading {
+    padding-top: 50px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.block-heading h2 {
+    color: #3b99e0;
+    margin-bottom: 20px;
+}
+
+.block-heading p {
+    max-width: 420px;
+    margin: auto;
+    color: #666;
+}
+
+/* Product Section */
+
+.items {
+    background-color: white;
+    padding: 20px;
+}
+
+.product {
+    padding: 25px 0;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.product:last-child {
+    border-bottom: none;
+}
+
+.product img {
+    max-height: 150px;
+    object-fit: contain;
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.product-name a {
+    color: #3b99e0;
+}
+
+.product-info {
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.product-info span {
+    font-weight: 600;
+}
+
+.quantity {
+    text-align: center;
+}
+
+.quantity-input {
+    width: 80px;
+    margin: auto;
+}
+
+.product .price {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Summary Section */
+
+.summary {
+    border-top: 2px solid #5ea4f3;
+    background-color: #f7fbff;
+    height: 100%;
+    padding: 30px;
+}
+
+.summary h3 {
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: 600;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.summary-item {
+    padding-bottom: 10px;
+    padding-top: 10px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.summary-item .text {
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.summary-item .price {
+    float: right;
+}
+
+.summary button {
+    margin-top: 20px;
+    background-color: #3b99e0;
+    border-color: #3b99e0;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 991px) {
+    .summary {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+    .product {
+        text-align: center;
+    }
+
+    .product-name,
+    .quantity,
+    .product .price {
+        margin-top: 15px;
+    }
+}
